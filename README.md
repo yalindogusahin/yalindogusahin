@@ -27,9 +27,8 @@ When I'm not automating things, I'm playing guitar or kite surfing.
 
 | Project | Description |
 |---------|-------------|
-| [agentgateway](https://github.com/yalindogusahin/agentgateway) | Next Generation Agentic Proxy for AI Agents and MCP servers 🦀 Rust |
 | [ansible-ai-agent](https://github.com/yalindogusahin/ansible-ai-agent) | LLM-driven cross-host investigation agent for Ansible 🐍 Python |
-| [ccstatusline](https://github.com/yalindogusahin/ccstatusline) | Beautiful, customizable statusline for Claude Code CLI 🚀 TypeScript |
+| [openscribe](https://github.com/yalindogusahin/openscribe) | Free, open-source music transcription app for macOS — waveform view, pitch-preserving slowdown, ±12 semitone transposition 🎸 Objective-C++ |
 | [mac_os_tftp_server](https://github.com/yalindogusahin/mac_os_tftp_server) | Start TFTP server on macOS ⭐ 11 |
 | [zpe_forti_ipsec](https://github.com/yalindogusahin/zpe_forti_ipsec) | Fortigate & Nodegrid S2S IPsec Tunnel |
 | [zpe_tailscale](https://github.com/yalindogusahin/zpe_tailscale) | Nodegrid Tailscale VPN integration |
@@ -41,7 +40,6 @@ When I'm not automating things, I'm playing guitar or kite surfing.
 | [python_prometheus_client](https://github.com/yalindogusahin/python_prometheus_client) | Ping server & export metrics to Prometheus |
 | [k8sconfigmerge](https://github.com/yalindogusahin/k8sconfigmerge) | Kubernetes multiple config merger playbook |
 | [ansiblewinrm](https://github.com/yalindogusahin/ansiblewinrm) | Windows WinRM script for Ansible |
-| [openscribe](https://github.com/yalindogusahin/openscribe) | Objective-C++ |
 
 ---
 
