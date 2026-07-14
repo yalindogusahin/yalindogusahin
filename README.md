@@ -9,7 +9,8 @@
 
 Developer & Platform engineer focused on automation, infrastructure as code,
 and building resilient systems — mostly with Python, Ansible, and Kafka.
-Speaker at [Confluent Current 2025](https://current.confluent.io/post-conference-videos-2025/ensuring-client-continuity-in-kafka-high-availability-in-confluent-kafka-lnd25).
+Speaker at [Confluent Current 2025](https://current.confluent.io/post-conference-videos-2025/ensuring-client-continuity-in-kafka-high-availability-in-confluent-kafka-lnd25)
+and writing about Kafka & platform engineering on [Medium](https://medium.com/@yalin.sahin).
 When I'm not automating things, I'm playing guitar or kite surfing.
 
 ---
@@ -44,26 +45,30 @@ When I'm not automating things, I'm playing guitar or kite surfing.
 
 ---
 
+## Writing
+
+| Article | Published |
+|---------|-----------|
+| [Changing Engines Mid-Flight: Automated Kafka Broker Replacements ✈️](https://medium.com/trendyol-tech/automated-kafka-broker-replacement-4376dc01e4d7) | Trendyol Tech · Jun 2025 |
+| [Ensuring Client Continuity in Kafka: Handling Broker Restarts with No Disruptions](https://medium.com/trendyol-tech/ensuring-client-continuity-in-kafka-handling-broker-restarts-with-no-disruptions-3d02ce9c117a) | Trendyol Tech · Nov 2024 |
+
+More on [medium.com/@yalin.sahin](https://medium.com/@yalin.sahin).
+
+---
+
 ## OSS Contributions
 
-Projects I've contributed to:
+Upstream pull requests to projects I use and care about:
 
-| Project | Description |
-|---------|-------------|
-| [spark-kubernetes-operator](https://github.com/yalindogusahin/spark-kubernetes-operator) | Apache Spark Kubernetes Operator ☕ Java |
-| [vllm](https://github.com/yalindogusahin/vllm) | High-throughput LLM inference engine 🐍 Python |
-| [DGX_Spark_Qwen3.5-122B-A10B-AR-INT4](https://github.com/yalindogusahin/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4) | Qwen3.5-122B on DGX Spark: 28.3 → 51 tok/s (+80%) |
-| [opencode-memory-compiler](https://github.com/yalindogusahin/opencode-memory-compiler) | Memory compiler for OpenCode 🐍 Python |
-| [coroot](https://github.com/yalindogusahin/coroot) | Open-source observability & APM with AI-powered RCA 🐹 Go |
-| [seaweedfs](https://github.com/yalindogusahin/seaweedfs) | Distributed storage system for blobs & objects 🐹 Go |
-| [kminion](https://github.com/yalindogusahin/kminion) | Prometheus exporter for Apache Kafka 🐹 Go |
-| [cp-ansible](https://github.com/yalindogusahin/cp-ansible) | Ansible playbooks for Confluent Platform 🧶 Jinja |
-| [operator](https://github.com/yalindogusahin/operator) | Kubernetes Operator for MinIO clusters 🐹 Go |
-| [minio](https://github.com/yalindogusahin/minio) | High-performance S3-compatible object store 🐹 Go |
-| [directpv](https://github.com/yalindogusahin/directpv) | Kubernetes CSI driver for Direct Attached Storage 🐹 Go |
-| [mc](https://github.com/yalindogusahin/mc) | Unix-like utilities for object storage 🐹 Go |
-| [object-browser](https://github.com/yalindogusahin/object-browser) | UI for MinIO Object Storage 🌐 JavaScript |
-| [helm](https://github.com/yalindogusahin/helm) | MinIO Helm Charts |
+| Project | Contribution |
+|---------|--------------|
+| [apache/spark-kubernetes-operator](https://github.com/apache/spark-kubernetes-operator) ☕ | [SPARK-58101] Fix misleading `spark.submit.deployMode=cluster` in the Spark Connect example, merged pre-v1.0.0 ([#753](https://github.com/apache/spark-kubernetes-operator/pull/753)) — Apache Spark contributor group member |
+| [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) 🐹 | Iceberg REST catalog support for the S3 service ([#8193](https://github.com/seaweedfs/seaweedfs/pull/8193), [#8205](https://github.com/seaweedfs/seaweedfs/pull/8205)) and volume server ingress ([#8084](https://github.com/seaweedfs/seaweedfs/pull/8084)) in the Helm chart |
+| [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) 🦀 | UI fix for virtual API key copy ([#2294](https://github.com/agentgateway/agentgateway/pull/2294)); built-in secret-detector LLM guardrails ([#2423](https://github.com/agentgateway/agentgateway/pull/2423)) and per-API-key telemetry ([#1973](https://github.com/agentgateway/agentgateway/pull/1973)) in review |
+| [jupyter-server/enterprise_gateway](https://github.com/jupyter-server/enterprise_gateway) 🐍 | `KERNEL_VOLUMES` / `KERNEL_VOLUME_MOUNTS` support for the Spark Operator ([#1430](https://github.com/jupyter-server/enterprise_gateway/pull/1430)) |
+| [albond/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4](https://github.com/albond/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4) ⚡ | Q8K asymmetric K/V quantization recipes & attention backend fix ([#4](https://github.com/albond/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4/pull/4)) |
+| [confluentinc/cp-ansible](https://github.com/confluentinc/cp-ansible) 🧶 | Fix for KRaft controller raft-metrics exposure ([#1900](https://github.com/confluentinc/cp-ansible/pull/1900), in review) |
+| [redpanda-data/kminion](https://github.com/redpanda-data/kminion) 🐹 | `ListOffsets` flag for finer metric control ([#280](https://github.com/redpanda-data/kminion/pull/280), in review) |
 
 ---
 
@@ -99,5 +104,6 @@ Projects I've contributed to:
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yalindsahin/)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yalin.sahin)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@microcan1)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-2D2D2D?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/microcan)
