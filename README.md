@@ -7,11 +7,12 @@
 
 ## About
 
-Developer & Platform engineer focused on automation, infrastructure as code,
-and building resilient systems — mostly with Python, Ansible, and Kafka.
-Speaker at [Confluent Current 2025](https://current.confluent.io/post-conference-videos-2025/ensuring-client-continuity-in-kafka-high-availability-in-confluent-kafka-lnd25)
-and writing about Kafka & platform engineering on [Medium](https://medium.com/@yalin.sahin).
-When I'm not automating things, I'm playing guitar or kite surfing.
+- 🏢 Platform Engineer @ **Tradition SA**, Lausanne · ex-**Trendyol Tech**
+- ⚡ Kafka specialist — HA, automated broker replacement, zero-disruption restarts
+- 🤖 Currently: LLM serving on NVIDIA DGX Spark (vLLM, quantization) & AI agents
+- 🧊 Building a lakehouse: Iceberg, SeaweedFS, Spark on Kubernetes, Trino
+- 🐘 Apache Spark contributor · 🎤 [Confluent Current 2025](https://current.confluent.io/post-conference-videos-2025/ensuring-client-continuity-in-kafka-high-availability-in-confluent-kafka-lnd25) speaker · ✍️ [Medium](https://medium.com/@yalin.sahin) author
+- 🎸 Guitar & kitesurfing when the terminal is closed
 
 ---
 
