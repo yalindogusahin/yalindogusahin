@@ -1,53 +1,103 @@
-# 🏄‍♂️ Yalın Doğu Şahin
-**`(DevOps/Cloud/Guitarist)`**
+# Yalın Doğu Şahin
 
-Hello! I'm Yalın Doğu Şahin, a DevOps/Cloud engineer who loves jazz music and kite surfing. On my GitHub profile, you'll find my work in software development, automation, and system optimization. I like developing automation scripts via Python and Ansible. You can find some repo's on my github that automates some stuff. Let's connect and collaborate on innovative projects!
-
-   <p align="left">
-      <a href="https://www.youtube.com/channel/UCvoh3ZrbjeIXu6-IbAGwf9w?sub_confirmation=1">
-         <img alt="youtube subscribers" title="Subscribe to my YouTube channel" src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCvoh3ZrbjeIXu6-IbAGwf9w?color=%23E05D44&label=SUBSCRIBE&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"/></a> 
-      <a href="https://www.youtube.com/channel/UCvoh3ZrbjeIXu6-IbAGwf9w">
-         <img alt="youtube views" title="YouTube views" src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCvoh3ZrbjeIXu6-IbAGwf9w?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"/></a> 
-      <a href="https://github.com/yalindogusahin/?tab=followers">
-         <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/yalindogusahin?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
-      <a href="https://github.com/yalindogusahin?tab=repositories&sort=stargazers">
-         <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/yalindogusahin?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/></a>
-   </p>
+**DE & Platform Engineer** — Lausanne, Switzerland
+🏢 Tradition SA  ·  Previously Trendyol Tech
 
 ---
 
-### Contents:
-  - [ZPE - Nodegrid OS Repositories](#categories)
-      - [Fortigate & Nodegrid S2S IP-Sec Tunnel🤖](https://github.com/yalindogusahin/zpe_forti_ipsec)
-      - [Nodegrid - MacOS Menu Bar Widget🚀](https://github.com/yalindogusahin/zpe_menubar_rumps)
-      - [Nodegrid Tailscale VPN 👨🏽‍💻](https://github.com/yalindogusahin/zpe_tailscale)
-      - [Nodegrid Wireguard VPN 💫](https://github.com/yalindogusahin/nodegrid_wireguard)
-      - [Python script to manage Nodegrid 😃](https://github.com/yalindogusahin/nodegrid_wireguard)
-      - [Nodegrid Google Authenticator Implementation 🗒](https://github.com/yalindogusahin/zpe_google_authenticator)
-      - [Nodegrid 128T VM installation with Ansible 🤗](https://github.com/yalindogusahin/zpe_128t)
-      - [Nodegrid Manage Connected Devices with Python 🎰](https://github.com/yalindogusahin/zpe-paramikoscript)
-  - [Windows WinRM script for Ansible](https://github.com/yalindogusahin/ansiblewinrm)
-  - [Python Prometheus Ping Client](https://github.com/yalindogusahin/python_prometheus_client)
-  - [MacOS TFTP server](https://github.com/yalindogusahin/mac_os_tftp_server)
-  - [Kubernetes](#categories)
-      - [ Kubernetes Multiple Config Merger Playbook](https://github.com/yalindogusahin/k8sconfigmerge) 
+## About
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p><h3 align="left">Connect with me:</h3><p align="left">
-<a href="https://www.linkedin.com/in/yalindsahin/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/yalindsahin/" height="30" width="40" /></a>
-<a href="https://www.youtube.com/@microcan1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/channel/ucvoh3zrbjeixu6-ibagwf9w" height="30" width="40" /></a>
-<a href="https://tryhackme.com/p/microcan" target="blank"><img align="center" src="https://svgshare.com/i/td4.svg" alt="https://tryhackme.com/p/microcan" height="30" width="40" /></a>
-</p>
+Developer & Platform engineer focused on automation, infrastructure as code,
+and building resilient systems — mostly with Python, Ansible, and Kafka.
+Speaker at [Confluent Current 2025](https://current.confluent.io/post-conference-videos-2025/ensuring-client-continuity-in-kafka-high-availability-in-confluent-kafka-lnd25).
+When I'm not automating things, I'm playing guitar or kite surfing.
 
 ---
 
+## Speaking
 
-### 🧰 Languages and Tools:
-<p align="left"><a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a><a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a><a href="https://www.ansible.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Ansible_logo.svg" alt="ansible" width="40" height="40"/> </a><a href="https://www.terraform.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="ansible" width="40" height="40"/> </a><a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> 
-</p>
+| Talk | Event |
+|------|-------|
+| [Ensuring Client Continuity in Kafka: High Availability in Confluent Kafka](https://current.confluent.io/post-conference-videos-2025/ensuring-client-continuity-in-kafka-high-availability-in-confluent-kafka-lnd25) ⚡ Lightning Talk | [Confluent Current 2025](https://current.confluent.io) — London |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yalindogusahin&show_icons=true&locale=en&layout=compact" alt="yalindogusahin" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yalindogusahin&show_icons=true&locale=en" alt="yalindogusahin" /></p>
+## Projects
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yalindogusahin&" alt="yalindogusahin" /></p>
+| Project | Description |
+|---------|-------------|
+| [agentgateway](https://github.com/yalindogusahin/agentgateway) | Next Generation Agentic Proxy for AI Agents and MCP servers 🦀 Rust |
+| [ansible-ai-agent](https://github.com/yalindogusahin/ansible-ai-agent) | LLM-driven cross-host investigation agent for Ansible 🐍 Python |
+| [ccstatusline](https://github.com/yalindogusahin/ccstatusline) | Beautiful, customizable statusline for Claude Code CLI 🚀 TypeScript |
+| [mac_os_tftp_server](https://github.com/yalindogusahin/mac_os_tftp_server) | Start TFTP server on macOS ⭐ 11 |
+| [zpe_forti_ipsec](https://github.com/yalindogusahin/zpe_forti_ipsec) | Fortigate & Nodegrid S2S IPsec Tunnel |
+| [zpe_tailscale](https://github.com/yalindogusahin/zpe_tailscale) | Nodegrid Tailscale VPN integration |
+| [nodegrid_wireguard](https://github.com/yalindogusahin/nodegrid_wireguard) | Wireguard VPN configs for ZPE & clients |
+| [zpe_google_authenticator](https://github.com/yalindogusahin/zpe_google_authenticator) | 2FA for ZPE devices via Google Authenticator |
+| [zpe_128t](https://github.com/yalindogusahin/zpe_128t) | 128T VM installation with Ansible |
+| [zpe_menubar_rumps](https://github.com/yalindogusahin/zpe_menubar_rumps) | macOS menu bar widget for Nodegrid |
+| [zpe-paramikoscript](https://github.com/yalindogusahin/zpe-paramikoscript) | Manage connected devices with Python |
+| [python_prometheus_client](https://github.com/yalindogusahin/python_prometheus_client) | Ping server & export metrics to Prometheus |
+| [k8sconfigmerge](https://github.com/yalindogusahin/k8sconfigmerge) | Kubernetes multiple config merger playbook |
+| [ansiblewinrm](https://github.com/yalindogusahin/ansiblewinrm) | Windows WinRM script for Ansible |
+| [openscribe](https://github.com/yalindogusahin/openscribe) | Objective-C++ |
 
+---
+
+## OSS Contributions
+
+Projects I've contributed to:
+
+| Project | Description |
+|---------|-------------|
+| [spark-kubernetes-operator](https://github.com/yalindogusahin/spark-kubernetes-operator) | Apache Spark Kubernetes Operator ☕ Java |
+| [vllm](https://github.com/yalindogusahin/vllm) | High-throughput LLM inference engine 🐍 Python |
+| [DGX_Spark_Qwen3.5-122B-A10B-AR-INT4](https://github.com/yalindogusahin/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4) | Qwen3.5-122B on DGX Spark: 28.3 → 51 tok/s (+80%) |
+| [opencode-memory-compiler](https://github.com/yalindogusahin/opencode-memory-compiler) | Memory compiler for OpenCode 🐍 Python |
+| [coroot](https://github.com/yalindogusahin/coroot) | Open-source observability & APM with AI-powered RCA 🐹 Go |
+| [seaweedfs](https://github.com/yalindogusahin/seaweedfs) | Distributed storage system for blobs & objects 🐹 Go |
+| [kminion](https://github.com/yalindogusahin/kminion) | Prometheus exporter for Apache Kafka 🐹 Go |
+| [cp-ansible](https://github.com/yalindogusahin/cp-ansible) | Ansible playbooks for Confluent Platform 🧶 Jinja |
+| [operator](https://github.com/yalindogusahin/operator) | Kubernetes Operator for MinIO clusters 🐹 Go |
+| [minio](https://github.com/yalindogusahin/minio) | High-performance S3-compatible object store 🐹 Go |
+| [directpv](https://github.com/yalindogusahin/directpv) | Kubernetes CSI driver for Direct Attached Storage 🐹 Go |
+| [mc](https://github.com/yalindogusahin/mc) | Unix-like utilities for object storage 🐹 Go |
+| [object-browser](https://github.com/yalindogusahin/object-browser) | UI for MinIO Object Storage 🌐 JavaScript |
+| [helm](https://github.com/yalindogusahin/helm) | MinIO Helm Charts |
+
+---
+
+## Tech Stack
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-CE4225?style=flat-square&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Ansible](https://img.shields.io/badge/-Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kafka](https://img.shields.io/badge/-Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Confluent](https://img.shields.io/badge/-Confluent-F29859?style=flat-square&logo=confluent&logoColor=white)
+![Prometheus](https://img.shields.io/badge/-Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yalindogusahin&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=yalindogusahin&show_icons=true&layout=compact&theme=tokyonight&hide_border=true)
+
+![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=yalindogusahin&theme=tokyonight&hide_border=true)
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yalindsahin/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@microcan1)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-2D2D2D?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/microcan)
