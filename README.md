@@ -23,26 +23,6 @@ When I'm not automating things, I'm playing guitar or kite surfing.
 
 ---
 
-## Projects
-
-| Project | Description |
-|---------|-------------|
-| [ansible-ai-agent](https://github.com/yalindogusahin/ansible-ai-agent) | LLM-driven cross-host investigation agent for Ansible 🐍 Python |
-| [openscribe](https://github.com/yalindogusahin/openscribe) | Free, open-source music transcription app for macOS — waveform view, pitch-preserving slowdown, ±12 semitone transposition 🎸 Objective-C++ |
-| [mac_os_tftp_server](https://github.com/yalindogusahin/mac_os_tftp_server) | Start TFTP server on macOS ⭐ 11 |
-| [zpe_forti_ipsec](https://github.com/yalindogusahin/zpe_forti_ipsec) | Fortigate & Nodegrid S2S IPsec Tunnel |
-| [zpe_tailscale](https://github.com/yalindogusahin/zpe_tailscale) | Nodegrid Tailscale VPN integration |
-| [nodegrid_wireguard](https://github.com/yalindogusahin/nodegrid_wireguard) | Wireguard VPN configs for ZPE & clients |
-| [zpe_google_authenticator](https://github.com/yalindogusahin/zpe_google_authenticator) | 2FA for ZPE devices via Google Authenticator |
-| [zpe_128t](https://github.com/yalindogusahin/zpe_128t) | 128T VM installation with Ansible |
-| [zpe_menubar_rumps](https://github.com/yalindogusahin/zpe_menubar_rumps) | macOS menu bar widget for Nodegrid |
-| [zpe-paramikoscript](https://github.com/yalindogusahin/zpe-paramikoscript) | Manage connected devices with Python |
-| [python_prometheus_client](https://github.com/yalindogusahin/python_prometheus_client) | Ping server & export metrics to Prometheus |
-| [k8sconfigmerge](https://github.com/yalindogusahin/k8sconfigmerge) | Kubernetes multiple config merger playbook |
-| [ansiblewinrm](https://github.com/yalindogusahin/ansiblewinrm) | Windows WinRM script for Ansible |
-
----
-
 ## Writing
 
 | Article | Published |
@@ -67,6 +47,26 @@ Upstream pull requests to projects I use and care about:
 | [albond/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4](https://github.com/albond/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4) ⚡ | Q8K asymmetric K/V quantization recipes & attention backend fix ([#4](https://github.com/albond/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4/pull/4)) |
 | [confluentinc/cp-ansible](https://github.com/confluentinc/cp-ansible) 🧶 | Fix for KRaft controller raft-metrics exposure ([#1900](https://github.com/confluentinc/cp-ansible/pull/1900), in review) |
 | [redpanda-data/kminion](https://github.com/redpanda-data/kminion) 🐹 | `ListOffsets` flag for finer metric control ([#280](https://github.com/redpanda-data/kminion/pull/280), in review) |
+
+---
+
+## Projects
+
+| Project | Description |
+|---------|-------------|
+| [ansible-ai-agent](https://github.com/yalindogusahin/ansible-ai-agent) | LLM-driven cross-host investigation agent for Ansible 🐍 Python |
+| [openscribe](https://github.com/yalindogusahin/openscribe) | Free, open-source music transcription app for macOS — waveform view, pitch-preserving slowdown, ±12 semitone transposition 🎸 Objective-C++ |
+| [mac_os_tftp_server](https://github.com/yalindogusahin/mac_os_tftp_server) | Start TFTP server on macOS ⭐ 11 |
+| [zpe_forti_ipsec](https://github.com/yalindogusahin/zpe_forti_ipsec) | Fortigate & Nodegrid S2S IPsec Tunnel |
+| [zpe_tailscale](https://github.com/yalindogusahin/zpe_tailscale) | Nodegrid Tailscale VPN integration |
+| [nodegrid_wireguard](https://github.com/yalindogusahin/nodegrid_wireguard) | Wireguard VPN configs for ZPE & clients |
+| [zpe_google_authenticator](https://github.com/yalindogusahin/zpe_google_authenticator) | 2FA for ZPE devices via Google Authenticator |
+| [zpe_128t](https://github.com/yalindogusahin/zpe_128t) | 128T VM installation with Ansible |
+| [zpe_menubar_rumps](https://github.com/yalindogusahin/zpe_menubar_rumps) | macOS menu bar widget for Nodegrid |
+| [zpe-paramikoscript](https://github.com/yalindogusahin/zpe-paramikoscript) | Manage connected devices with Python |
+| [python_prometheus_client](https://github.com/yalindogusahin/python_prometheus_client) | Ping server & export metrics to Prometheus |
+| [k8sconfigmerge](https://github.com/yalindogusahin/k8sconfigmerge) | Kubernetes multiple config merger playbook |
+| [ansiblewinrm](https://github.com/yalindogusahin/ansiblewinrm) | Windows WinRM script for Ansible |
 
 ---
 
