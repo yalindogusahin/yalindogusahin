@@ -10,8 +10,8 @@
 - 🏢 Platform Engineer @ **Tradition SA**, Lausanne · ex-**Trendyol Tech**
 - ⚡ Kafka specialist — HA, automated broker replacement, zero-disruption restarts
 - 🤖 Currently: LLM serving on NVIDIA DGX Spark (vLLM, quantization) & AI agents
-- 🧊 Building a lakehouse: Iceberg, SeaweedFS, Spark on Kubernetes, Trino
-- 🐘 Apache Spark contributor · 🎤 [Confluent Current 2025](https://current.confluent.io/post-conference-videos-2025/ensuring-client-continuity-in-kafka-high-availability-in-confluent-kafka-lnd25) speaker · ✍️ [Medium](https://medium.com/@yalin.sahin) author
+- 🧊 Building a lakehouse: Iceberg, Polaris, SeaweedFS, Spark on Kubernetes, Trino · cataloging & lineage with OpenMetadata
+- 🐘 Apache Spark & Apache Polaris contributor · 🎤 [Confluent Current 2025](https://current.confluent.io/post-conference-videos-2025/ensuring-client-continuity-in-kafka-high-availability-in-confluent-kafka-lnd25) speaker · ✍️ [Medium](https://medium.com/@yalin.sahin) author
 - 🎸 Guitar & kitesurfing when the terminal is closed
 
 ---
@@ -41,7 +41,9 @@ Upstream pull requests to projects I use and care about:
 
 | Project | Contribution |
 |---------|--------------|
-| [apache/spark-kubernetes-operator](https://github.com/apache/spark-kubernetes-operator) ☕ | [SPARK-58101] Fix misleading `spark.submit.deployMode=cluster` in the Spark Connect example, merged pre-v1.0.0 ([#753](https://github.com/apache/spark-kubernetes-operator/pull/753)) — Apache Spark contributor group member |
+| [apache/spark-kubernetes-operator](https://github.com/apache/spark-kubernetes-operator) ☕ | [SPARK-58101] Fix misleading `spark.submit.deployMode=cluster` in the Spark Connect example, merged pre-v1.0.0 ([#753](https://github.com/apache/spark-kubernetes-operator/pull/753)) — Apache Spark contributor group member; [SPARK-58691] metrics-scraping ingress for `SparkCluster` worker web ports ([#794](https://github.com/apache/spark-kubernetes-operator/pull/794), in review) |
+| [apache/polaris](https://github.com/apache/polaris) 🧊 | `--no-sts` / `--no-kms` on `catalogs update` in the Python CLI, so S3-compatible catalogs (MinIO, Ceph RGW, VAST) can be marked STS/KMS-less after creation ([#5166](https://github.com/apache/polaris/pull/5166)); `kmsUnavailable` support in the [polaris-tools](https://github.com/apache/polaris-tools) console ([#261](https://github.com/apache/polaris-tools/pull/261), in review) |
+| [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) 🐍 | OpenLineage Kafka connector: materialize CA/client certs to files so SSL actually applies, and mask `saslPassword` across API, UI and Python SDK ([#31294](https://github.com/open-metadata/OpenMetadata/pull/31294)) |
 | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) 🐹 | Iceberg REST catalog support for the S3 service ([#8193](https://github.com/seaweedfs/seaweedfs/pull/8193), [#8205](https://github.com/seaweedfs/seaweedfs/pull/8205)) and volume server ingress ([#8084](https://github.com/seaweedfs/seaweedfs/pull/8084)) in the Helm chart |
 | [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) 🦀 | UI fix for virtual API key copy ([#2294](https://github.com/agentgateway/agentgateway/pull/2294)); built-in secret-detector LLM guardrails ([#2423](https://github.com/agentgateway/agentgateway/pull/2423)) and per-API-key telemetry ([#1973](https://github.com/agentgateway/agentgateway/pull/1973)) in review |
 | [jupyter-server/enterprise_gateway](https://github.com/jupyter-server/enterprise_gateway) 🐍 | `KERNEL_VOLUMES` / `KERNEL_VOLUME_MOUNTS` support for the Spark Operator ([#1430](https://github.com/jupyter-server/enterprise_gateway/pull/1430)) |
