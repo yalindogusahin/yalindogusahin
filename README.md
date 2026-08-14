@@ -11,7 +11,9 @@
 - ⚡ Kafka specialist — HA, automated broker replacement, zero-disruption restarts
 - 🤖 Currently: LLM serving on NVIDIA DGX Spark (vLLM, quantization) & AI agents
 - 🧊 Building a lakehouse: Iceberg, Polaris, SeaweedFS, Spark on Kubernetes, Trino · cataloging & lineage with OpenMetadata
-- 🐘 Apache Spark & Apache Polaris contributor · 🎤 [Confluent Current 2025](https://current.confluent.io/post-conference-videos-2025/ensuring-client-continuity-in-kafka-high-availability-in-confluent-kafka-lnd25) speaker · ✍️ [Medium](https://medium.com/@yalin.sahin) author
+- 🐘 Apache Spark & Apache Polaris contributor
+- 🎤 [Confluent Current 2025](https://current.confluent.io/post-conference-videos-2025/ensuring-client-continuity-in-kafka-high-availability-in-confluent-kafka-lnd25) speaker
+- ✍️ [Medium](https://medium.com/@yalin.sahin) author
 - 🎸 Guitar & kitesurfing when the terminal is closed
 
 ---
