@@ -44,14 +44,15 @@ Upstream pull requests to projects I use and care about:
 | Project | Contribution |
 |---------|--------------|
 | [apache/spark-kubernetes-operator](https://github.com/apache/spark-kubernetes-operator) ☕ | [SPARK-58101] Fix misleading `spark.submit.deployMode=cluster` in the Spark Connect example, merged pre-v1.0.0 ([#753](https://github.com/apache/spark-kubernetes-operator/pull/753)) — Apache Spark contributor group member; [SPARK-58691] metrics-scraping ingress for `SparkCluster` worker web ports ([#794](https://github.com/apache/spark-kubernetes-operator/pull/794), in review) |
+| [apache/yunikorn-web](https://github.com/apache/yunikorn-web) 🪁 | [YUNIKORN-3657] Clear stale queue levels when a different parent queue is expanded ([#291](https://github.com/apache/yunikorn-web/pull/291), merged as [`d77b7d00`](https://github.com/apache/yunikorn-web/commit/d77b7d00570d2323041f3dd56695563d05999fe9)) |
 | [apache/polaris](https://github.com/apache/polaris) 🧊 | `--no-sts` / `--no-kms` on `catalogs update` in the Python CLI, so S3-compatible catalogs (MinIO, Ceph RGW, VAST) can be marked STS/KMS-less after creation ([#5166](https://github.com/apache/polaris/pull/5166)); `kmsUnavailable` support in the [polaris-tools](https://github.com/apache/polaris-tools) console ([#261](https://github.com/apache/polaris-tools/pull/261), in review) |
 | [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) 🐍 | OpenLineage Kafka connector: materialize CA/client certs to files so SSL actually applies, and mask `saslPassword` across API, UI and Python SDK ([#31294](https://github.com/open-metadata/OpenMetadata/pull/31294)) |
 | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) 🐹 | Iceberg REST catalog support for the S3 service ([#8193](https://github.com/seaweedfs/seaweedfs/pull/8193), [#8205](https://github.com/seaweedfs/seaweedfs/pull/8205)) and volume server ingress ([#8084](https://github.com/seaweedfs/seaweedfs/pull/8084)) in the Helm chart |
-| [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) 🦀 | UI fix for virtual API key copy ([#2294](https://github.com/agentgateway/agentgateway/pull/2294)); built-in secret-detector LLM guardrails ([#2423](https://github.com/agentgateway/agentgateway/pull/2423)) and per-API-key telemetry ([#1973](https://github.com/agentgateway/agentgateway/pull/1973)) in review |
+| [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) 🦀 | UI fix for virtual API key copy ([#2294](https://github.com/agentgateway/agentgateway/pull/2294)); built-in secret-detector LLM guardrails ([#2423](https://github.com/agentgateway/agentgateway/pull/2423)) and input/output token, TTFT & decode-speed analytics measures ([#4822](https://github.com/agentgateway/agentgateway/pull/4822)) in review |
 | [jupyter-server/enterprise_gateway](https://github.com/jupyter-server/enterprise_gateway) 🐍 | `KERNEL_VOLUMES` / `KERNEL_VOLUME_MOUNTS` support for the Spark Operator ([#1430](https://github.com/jupyter-server/enterprise_gateway/pull/1430)) |
 | [albond/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4](https://github.com/albond/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4) ⚡ | Q8K asymmetric K/V quantization recipes & attention backend fix ([#4](https://github.com/albond/DGX_Spark_Qwen3.5-122B-A10B-AR-INT4/pull/4)) |
+| [jetnet/glm53-flash-nvfp4-tp3](https://github.com/jetnet/glm53-flash-nvfp4-tp3) ⚡ | DFlash2 speculative decoding at TP=3 on 3× DGX Spark, +28% decode throughput over MTP-3 ([#1](https://github.com/jetnet/glm53-flash-nvfp4-tp3/pull/1)) |
 | [confluentinc/cp-ansible](https://github.com/confluentinc/cp-ansible) 🧶 | Fix for KRaft controller raft-metrics exposure ([#1900](https://github.com/confluentinc/cp-ansible/pull/1900), in review) |
-| [redpanda-data/kminion](https://github.com/redpanda-data/kminion) 🐹 | `ListOffsets` flag for finer metric control ([#280](https://github.com/redpanda-data/kminion/pull/280), in review) |
 
 ---
 
@@ -60,6 +61,7 @@ Upstream pull requests to projects I use and care about:
 | Project | Description |
 |---------|-------------|
 | [ansible-ai-agent](https://github.com/yalindogusahin/ansible-ai-agent) | LLM-driven cross-host investigation agent for Ansible 🐍 Python |
+| [jev-pandas](https://github.com/yalindogusahin/jev-pandas) | Explore pandas dataframes with natural-language filtering, classification, and scoring 🐍 Python |
 | [openscribe](https://github.com/yalindogusahin/openscribe) | Free, open-source music transcription app for macOS — waveform view, pitch-preserving slowdown, ±12 semitone transposition 🎸 Objective-C++ |
 | [mac_os_tftp_server](https://github.com/yalindogusahin/mac_os_tftp_server) | Start TFTP server on macOS ⭐ 11 |
 | [zpe_forti_ipsec](https://github.com/yalindogusahin/zpe_forti_ipsec) | Fortigate & Nodegrid S2S IPsec Tunnel |
